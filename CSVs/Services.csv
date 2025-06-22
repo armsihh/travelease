@@ -1,0 +1,181 @@
+ServiceID,ServicePrice,ServiceDescription,Availability,ServiceProviderID,TourOperatorID,ServiceRating
+1,3005.24,Hotel service with comfortable rooms,1,S0166,O0070,4
+2,9274.26,Hotel service with comfortable rooms,1,S0172,O0119,5
+3,11225.29,Hotel service with comfortable rooms,1,S0148,O0113,4
+4,14889.5,Hotel service with comfortable rooms,1,S0175,O0076,3
+5,16783.89,Hotel service with comfortable rooms,0,S0177,O0089,3
+6,5633.41,Hotel service with comfortable rooms,1,S0160,O0103,5
+7,8200.8,Hotel service with comfortable rooms,0,S0175,O0081,4
+8,4454.96,Hotel service with comfortable rooms,0,S0172,O0077,3
+9,7466.44,Hotel service with comfortable rooms,1,S0121,O0094,5
+10,19013.19,Hotel service with comfortable rooms,0,S0167,O0087,2
+11,10282.98,Hotel service with comfortable rooms,0,S0162,O0106,4
+12,10325.61,Hotel service with comfortable rooms,0,S0139,O0075,1
+13,8683.62,Hotel service with comfortable rooms,0,S0163,O0098,3
+14,8011.39,Hotel service with comfortable rooms,1,S0168,O0096,4
+15,7285.03,Hotel service with comfortable rooms,1,S0140,O0077,3
+16,5380.22,Hotel service with comfortable rooms,0,S0128,O0108,3
+17,11181.42,Hotel service with comfortable rooms,0,S0134,O0108,2
+18,10199.77,Hotel service with comfortable rooms,1,S0174,O0073,1
+19,6628.68,Hotel service with comfortable rooms,1,S0140,O0061,2
+20,14452.35,Hotel service with comfortable rooms,0,S0123,O0064,3
+21,11513.82,Hotel service with comfortable rooms,0,S0127,O0116,4
+22,1233.04,Hotel service with comfortable rooms,1,S0151,O0089,4
+23,7473.41,Hotel service with comfortable rooms,0,S0176,O0091,3
+24,3167.66,Hotel service with comfortable rooms,0,S0152,O0065,4
+25,11963.4,Hotel service with comfortable rooms,0,S0130,O0112,2
+26,11693.95,Hotel service with comfortable rooms,1,S0136,O0068,1
+27,11603.39,Hotel service with comfortable rooms,1,S0159,O0111,5
+28,12749.95,Hotel service with comfortable rooms,1,S0179,O0089,4
+29,6649.71,Hotel service with comfortable rooms,1,S0157,O0100,3
+30,2144.38,Hotel service with comfortable rooms,0,S0161,O0074,2
+31,6028.28,Hotel service with comfortable rooms,0,S0136,O0072,2
+32,11487.85,Hotel service with comfortable rooms,0,S0147,O0089,1
+33,14098.05,Hotel service with comfortable rooms,1,S0123,O0075,3
+34,6473.99,Hotel service with comfortable rooms,1,S0125,O0104,4
+35,5435.05,Hotel service with comfortable rooms,1,S0163,O0112,5
+36,18739.7,Hotel service with comfortable rooms,1,S0155,O0075,1
+37,13305.06,Hotel service with comfortable rooms,1,S0125,O0064,2
+38,4152.53,Hotel service with comfortable rooms,1,S0168,O0113,5
+39,11814.93,Hotel service with comfortable rooms,1,S0128,O0090,4
+40,14084.88,Hotel service with comfortable rooms,1,S0153,O0095,3
+41,10382.11,Hotel service with comfortable rooms,0,S0123,O0117,5
+42,9208.54,Hotel service with comfortable rooms,1,S0137,O0062,5
+43,2735.21,Hotel service with comfortable rooms,0,S0157,O0063,3
+44,15499.07,Hotel service with comfortable rooms,0,S0154,O0102,4
+45,9402.36,Hotel service with comfortable rooms,1,S0158,O0088,2
+46,13060.91,Hotel service with comfortable rooms,1,S0151,O0083,1
+47,8758.61,Hotel service with comfortable rooms,1,S0175,O0071,1
+48,7266.27,Hotel service with comfortable rooms,1,S0163,O0086,3
+49,16457.75,Hotel service with comfortable rooms,0,S0126,O0081,4
+50,5795.58,Hotel service with comfortable rooms,0,S0176,O0093,4
+51,16673.62,Hotel service with comfortable rooms,0,S0150,O0087,5
+52,2029.88,Hotel service with comfortable rooms,1,S0169,O0092,5
+53,12882.77,Hotel service with comfortable rooms,0,S0138,O0096,2
+54,3489.25,Hotel service with comfortable rooms,1,S0177,O0105,4
+55,10209.52,Hotel service with comfortable rooms,0,S0172,O0076,5
+56,14485.87,Hotel service with comfortable rooms,1,S0121,O0096,5
+57,8751.82,Hotel service with comfortable rooms,0,S0150,O0068,1
+58,13306.48,Hotel service with comfortable rooms,0,S0180,O0106,4
+59,6545.37,Hotel service with comfortable rooms,1,S0174,O0091,4
+60,19624.65,Hotel service with comfortable rooms,0,S0156,O0070,4
+61,2207.03,Car transport service with premium quality,1,S0150,O0094,5
+62,5776.87,Car transport service with premium quality,0,S0164,O0117,1
+63,11202.44,SUV transport service with premium quality,1,S0128,O0079,3
+64,9260.54,Van transport service with premium quality,1,S0167,O0117,1
+65,14673.93,Bus transport service with premium quality,0,S0179,O0067,5
+66,17539.85,Coaster transport service with premium quality,1,S0159,O0073,5
+67,3903.95,Bus transport service with premium quality,0,S0170,O0120,5
+68,11076.72,Car transport service with premium quality,0,S0141,O0092,5
+69,1370.06,SUV transport service with premium quality,1,S0136,O0064,3
+70,5576.56,SUV transport service with premium quality,0,S0167,O0092,1
+71,16504.44,Bus transport service with premium quality,0,S0163,O0091,2
+72,18990.12,SUV transport service with premium quality,0,S0154,O0116,3
+73,12525.28,Car transport service with premium quality,0,S0169,O0107,5
+74,14107.49,Car transport service with premium quality,1,S0163,O0102,4
+75,8094.99,SUV transport service with premium quality,1,S0136,O0075,1
+76,2216.49,SUV transport service with premium quality,0,S0156,O0075,5
+77,12180.36,Bus transport service with premium quality,0,S0166,O0101,1
+78,2118.6,Coaster transport service with premium quality,0,S0176,O0082,1
+79,2346.29,Bus transport service with premium quality,0,S0163,O0092,3
+80,5070.5,Bus transport service with premium quality,0,S0157,O0091,5
+81,5616.95,SUV transport service with premium quality,1,S0133,O0067,4
+82,2841.69,SUV transport service with premium quality,1,S0148,O0087,3
+83,9873.47,Coaster transport service with premium quality,0,S0124,O0086,1
+84,14836.06,SUV transport service with premium quality,0,S0133,O0073,2
+85,11189.43,Coaster transport service with premium quality,0,S0132,O0078,4
+86,9789.93,Bus transport service with premium quality,0,S0172,O0116,4
+87,17263.37,Coaster transport service with premium quality,0,S0162,O0095,1
+88,16884.52,Coaster transport service with premium quality,0,S0131,O0087,2
+89,10227.18,Bus transport service with premium quality,0,S0178,O0064,4
+90,4128.11,Plane transport service with premium quality,0,S0137,O0120,4
+91,15897.34,Car transport service with premium quality,1,S0148,O0105,3
+92,19189.04,Bus transport service with premium quality,1,S0133,O0079,2
+93,5136.32,Van transport service with premium quality,0,S0168,O0095,5
+94,2158.19,Plane transport service with premium quality,1,S0124,O0098,1
+95,10058.98,SUV transport service with premium quality,0,S0153,O0066,1
+96,17175.51,Van transport service with premium quality,0,S0125,O0104,5
+97,17374.56,Bus transport service with premium quality,1,S0177,O0097,1
+98,5678.09,Bus transport service with premium quality,0,S0126,O0087,5
+99,13490.09,SUV transport service with premium quality,1,S0134,O0103,3
+100,14607.64,Plane transport service with premium quality,0,S0146,O0069,3
+101,13762.11,Plane transport service with premium quality,1,S0141,O0120,4
+102,15285.43,SUV transport service with premium quality,0,S0150,O0100,1
+103,19970.63,Car transport service with premium quality,0,S0155,O0074,1
+104,10611.81,Car transport service with premium quality,0,S0177,O0065,3
+105,17706.13,Plane transport service with premium quality,1,S0131,O0089,3
+106,16841.15,Van transport service with premium quality,1,S0172,O0102,5
+107,11049.87,Bus transport service with premium quality,1,S0177,O0069,1
+108,6024.85,SUV transport service with premium quality,0,S0130,O0078,5
+109,6353.37,Plane transport service with premium quality,0,S0134,O0104,3
+110,13050.52,Plane transport service with premium quality,1,S0152,O0077,5
+111,18201.39,SUV transport service with premium quality,0,S0161,O0088,1
+112,16757.61,Bus transport service with premium quality,0,S0142,O0110,1
+113,3485.57,Van transport service with premium quality,1,S0168,O0089,2
+114,11481.93,Plane transport service with premium quality,1,S0121,O0068,5
+115,2429.63,Bus transport service with premium quality,0,S0123,O0114,5
+116,8015.1,Car transport service with premium quality,0,S0129,O0063,4
+117,6856.91,Coaster transport service with premium quality,0,S0134,O0104,3
+118,5741.07,Car transport service with premium quality,0,S0170,O0096,3
+119,17798.56,Van transport service with premium quality,1,S0168,O0070,5
+120,18589.51,Plane transport service with premium quality,0,S0172,O0112,2
+121,4364,Guide service with premium quality,1,S0132,O0108,1
+122,18565.26,Guide service with premium quality,1,S0138,O0071,2
+123,15960.12,Guide service with premium quality,0,S0176,O0063,4
+124,17313.27,Guide service with premium quality,0,S0173,O0119,2
+125,9745.76,Guide service with premium quality,1,S0135,O0062,2
+126,13540.63,Guide service with premium quality,1,S0138,O0116,3
+127,2318.99,Guide service with premium quality,1,S0162,O0093,3
+128,8593.89,Guide service with premium quality,1,S0128,O0117,1
+129,19437.61,Guide service with premium quality,0,S0137,O0063,5
+130,3059.65,Guide service with premium quality,1,S0167,O0111,3
+131,6959.87,Guide service with premium quality,0,S0178,O0097,4
+132,4611.5,Guide service with premium quality,0,S0121,O0094,4
+133,18585.93,Guide service with premium quality,0,S0148,O0065,3
+134,19028.62,Guide service with premium quality,1,S0141,O0103,5
+135,17112.29,Guide service with premium quality,1,S0140,O0103,5
+136,8759.47,Guide service with premium quality,1,S0156,O0069,3
+137,4644.96,Guide service with premium quality,1,S0160,O0097,2
+138,6718.05,Guide service with premium quality,0,S0139,O0074,3
+139,9167.87,Guide service with premium quality,1,S0149,O0089,4
+140,13836.92,Guide service with premium quality,1,S0163,O0066,2
+141,6391.94,Guide service with premium quality,1,S0173,O0109,1
+142,5462.5,Guide service with premium quality,1,S0172,O0073,2
+143,3799.73,Guide service with premium quality,0,S0151,O0100,2
+144,17145.02,Guide service with premium quality,0,S0147,O0117,4
+145,12965.54,Guide service with premium quality,0,S0152,O0086,4
+146,5635.7,Guide service with premium quality,0,S0170,O0088,1
+147,5157.98,Guide service with premium quality,1,S0156,O0076,1
+148,18431.93,Guide service with premium quality,0,S0129,O0112,4
+149,9828.22,Guide service with premium quality,1,S0160,O0113,4
+150,14666.21,Guide service with premium quality,1,S0149,O0118,5
+151,4024,Guide service with premium quality,1,S0137,O0109,4
+152,5697.56,Guide service with premium quality,1,S0152,O0101,5
+153,5545.67,Guide service with premium quality,1,S0166,O0079,1
+154,5455.38,Guide service with premium quality,1,S0178,O0095,3
+155,2530.98,Guide service with premium quality,0,S0145,O0105,2
+156,3903.3,Guide service with premium quality,0,S0147,O0087,1
+157,7286.75,Guide service with premium quality,1,S0124,O0074,4
+158,16824.93,Guide service with premium quality,1,S0165,O0062,5
+159,17277.91,Guide service with premium quality,1,S0121,O0083,4
+160,6673.64,Guide service with premium quality,1,S0155,O0108,4
+161,14958.05,Guide service with premium quality,0,S0135,O0078,4
+162,9280.88,Guide service with premium quality,0,S0142,O0103,4
+163,13903.7,Guide service with premium quality,1,S0174,O0090,2
+164,18471.29,Guide service with premium quality,0,S0158,O0097,4
+165,13597,Guide service with premium quality,0,S0129,O0116,4
+166,9772.27,Guide service with premium quality,0,S0145,O0081,3
+167,5021.55,Guide service with premium quality,1,S0169,O0117,3
+168,8203.4,Guide service with premium quality,1,S0174,O0066,3
+169,9935.83,Guide service with premium quality,0,S0135,O0102,3
+170,2303.75,Guide service with premium quality,0,S0136,O0073,1
+171,16945.35,Guide service with premium quality,0,S0129,O0091,2
+172,13719.72,Guide service with premium quality,0,S0165,O0077,4
+173,15571.06,Guide service with premium quality,0,S0159,O0108,5
+174,14648.79,Guide service with premium quality,0,S0127,O0098,3
+175,1487.89,Guide service with premium quality,1,S0164,O0119,5
+176,19205.28,Guide service with premium quality,1,S0125,O0098,2
+177,14121.67,Guide service with premium quality,0,S0165,O0110,1
+178,6730.07,Guide service with premium quality,0,S0171,O0063,5
+179,7596.87,Guide service with premium quality,1,S0125,O0093,3
+180,13303.32,Guide service with premium quality,0,S0173,O0092,4

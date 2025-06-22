@@ -1,0 +1,61 @@
+ProviderID,ProviderName,ProviderRegion
+S0121,Khan Services,Khyber Pakhtunkhwa
+S0122,Shah Services,Gilgit-Baltistan
+S0123,Qureshi Group,Islamabad Capital Territory
+S0124,Abbasi Services,Khyber Pakhtunkhwa
+S0125,Abbasi Enterprise,Islamabad Capital Territory
+S0126,Malik Solutions,Gilgit-Baltistan
+S0127,Shah Solutions,Azad Kashmir
+S0128,Abbasi Solutions,Sindh
+S0129,Sheikh Group,Khyber Pakhtunkhwa
+S0130,Mughal Solutions,Punjab
+S0131,Chaudhry Enterprise,Khyber Pakhtunkhwa
+S0132,Abbasi Group,Balochistan
+S0133,Siddiqui Services,Khyber Pakhtunkhwa
+S0134,Sheikh Solutions,Azad Kashmir
+S0135,Farooq Enterprise,Gilgit-Baltistan
+S0136,Qureshi Solutions,Balochistan
+S0137,Sheikh Services,Balochistan
+S0138,Rana Enterprise,Islamabad Capital Territory
+S0139,Hashmi Group,Balochistan
+S0140,Hashmi Solutions,Khyber Pakhtunkhwa
+S0141,Rana Solutions,Balochistan
+S0142,Sheikh Enterprise,Gilgit-Baltistan
+S0143,Siddiqui Solutions,Khyber Pakhtunkhwa
+S0144,Hashmi Enterprise,Khyber Pakhtunkhwa
+S0145,Farooq Services,Azad Kashmir
+S0146,Mughal Group,Islamabad Capital Territory
+S0147,Zahid Services,Islamabad Capital Territory
+S0148,Chaudhry Group,Sindh
+S0149,Zahid Enterprise,Islamabad Capital Territory
+S0150,Mughal Enterprise,Gilgit-Baltistan
+S0151,Siddiqui Group,Azad Kashmir
+S0152,Nawaz Services,Punjab
+S0153,Farooq Group,Sindh
+S0154,Qureshi Enterprise,Islamabad Capital Territory
+S0155,Malik Services,Punjab
+S0156,Rana Services,Balochistan
+S0157,Malik Group,Balochistan
+S0158,Rana Group,Khyber Pakhtunkhwa
+S0159,Shah Enterprise,Khyber Pakhtunkhwa
+S0160,Mughal Services,Balochistan
+S0161,Khan Group,Azad Kashmir
+S0162,Nawaz Solutions,Gilgit-Baltistan
+S0163,Chaudhry Solutions,Khyber Pakhtunkhwa
+S0164,Siddiqui Enterprise,Azad Kashmir
+S0165,Zahid Solutions,Balochistan
+S0166,Butt Group,Islamabad Capital Territory
+S0167,Qureshi Services,Islamabad Capital Territory
+S0168,Butt Enterprise,Punjab
+S0169,Shah Group,Gilgit-Baltistan
+S0170,Farooq Solutions,Khyber Pakhtunkhwa
+S0171,Khan Enterprise,Sindh
+S0172,Hashmi Services,Sindh
+S0173,Butt Solutions,Azad Kashmir
+S0174,Zahid Group,Balochistan
+S0175,Nawaz Group,Sindh
+S0176,Khan Solutions,Balochistan
+S0177,Nawaz Enterprise,Gilgit-Baltistan
+S0178,Chaudhry Services,Gilgit-Baltistan
+S0179,Butt Services,Punjab
+S0180,Malik Enterprise,Punjab

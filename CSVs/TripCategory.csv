@@ -1,0 +1,51 @@
+TripCatID,CategoryName,AdminID,CategoryDescription
+1,Cultural Discovery,A0001,"Immerse yourself in the traditions, languages, and customs of diverse communities."
+2,Beach Holidays,A0015,Relax on sun-kissed shores with sea breezes and tropical vibes.
+3,Historical Sites,A0020,Walk through ancient ruins and landmarks steeped in rich history.
+4,Luxury Escapes,A0007,"Experience opulence with high-end resorts, spas, and fine dining."
+5,Family Friendly,A0012,Enjoy activities and destinations perfect for all ages.
+6,Wildlife Encounters,A0003,Get up close with exotic animals in their natural habitats.
+7,Spiritual Journeys,A0018,Reconnect with yourself through visits to sacred places and practices.
+8,Honeymoon Getaways,A0005,Romantic retreats designed for newlyweds and couples.
+9,Winter Adventures,A0019,"Embrace the chill with skiing, snowboarding, and icy exploration."
+10,Desert Expeditions,A0011,Explore vast dunes and starry skies in remote desert landscapes.
+11,Eco-Tourism,A0004,Travel consciously with low-impact and sustainable tourism experiences.
+12,Food Trails,A0016,Savor regional flavors and culinary experiences from around the world.
+13,Photography Trips,A0009,Capture stunning landscapes and cultures through your lens.
+14,Volunteer Travel,A0014,Make a difference while exploring new destinations.
+15,Festival Packages,A0002,Celebrate vibrant cultures and traditions through local festivals.
+16,Shopping Tours,A0010,"Shop unique souvenirs, fashion, and crafts around the globe."
+17,Cruise Vacations,A0006,Sail through scenic waters with all-inclusive floating adventures.
+18,Wellness Retreats,A0017,Recharge your body and mind with holistic wellness escapes.
+19,Cycling Routes,A0013,Pedal through scenic routes and bike-friendly destinations.
+20,Mountain Climbing,A0008,Challenge yourself with high-altitude treks and rocky climbs.
+21,Nomadic Adventures,A0001,Experience life on the move with immersive nomadic lifestyles.
+22,Mindfulness Travel,A0015,Slow down with purposeful travel focused on presence and reflection.
+23,Business Travel,A0020,"Travel for meetings, networking, and corporate events with ease."
+24,Educational Tours,A0007,Learn beyond the classroom with immersive educational experiences.
+25,Adventure Tours,A0012,Get your adrenaline pumping with thrilling outdoor adventures.
+26,Island Hopping,A0003,"Hop between islands discovering beaches, culture, and marine life."
+27,Jungle Safari,A0018,Venture deep into lush jungles for thrilling wildlife safaris.
+28,Backpacking,A0005,"Explore the world on a shoestring with flexible, spontaneous travel."
+29,Local Homestays,A0019,Live like a local with authentic stays in family-run homes.
+30,Island Retreats,A0011,"Unplug and unwind on peaceful, secluded island resorts."
+31,Yoga & Meditation,A0004,Find inner peace with guided yoga and meditation retreats.
+32,Hidden Gems Tours,A0016,Discover offbeat destinations that few have explored.
+33,Pet-Friendly Trips,A0009,Take your furry friends along for travel designed with pets in mind.
+34,Heritage Circuits,A0014,"Tour monuments, forts, and palaces that reflect cultural heritage."
+35,Coffee & Tea Trails,A0002,Follow aromatic trails through coffee plantations and tea estates.
+36,Desert Camping,A0010,Camp beneath the stars on vast desert plains.
+37,Ski & Snowboarding,A0006,"Hit the slopes for skiing, snowboarding, and alpine fun."
+38,Architecture Discovery,A0017,Explore iconic buildings and architectural marvels through time.
+39,Craft & Artisan Tours,A0013,Meet skilled artisans and explore the heart of handmade crafts.
+40,Music Pilgrimage,A0008,Follow the legacy of music legends through iconic destinations.
+41,Botanical Trails,A0001,Wander lush gardens with rare and native plant species.
+42,Diving Expeditions,A0015,Dive into underwater worlds teeming with marine life.
+43,Spice Route Journeys,A0020,Trace ancient trade routes filled with spices and flavors.
+44,Tea Garden Tours,A0007,Sip serenity in lush tea gardens and scenic estates.
+45,Nomad Lifestyle Experience,A0012,Experience minimalist living with the global nomad mindset.
+46,Tribal Tours,A0003,Connect with indigenous cultures through guided tribal visits.
+47,Sunset Watching,A0018,"Watch breathtaking sunsets over hills, oceans, and cities."
+48,Nature Photography,A0005,"Capture nature s beauty in forests, mountains, and coasts."
+49,Lakeside Camping,A0019,Camp by tranquil lakes and wake up to peaceful waters.
+50,Fishing Adventures,A0011,"Reel in excitement on fishing trips in lakes, rivers, and seas."

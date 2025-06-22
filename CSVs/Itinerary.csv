@@ -1,0 +1,189 @@
+ItineraryID,TripID,ItnDayNumber,Activity
+1,1,1,Adventure activity such as hiking or trekking in Lahore.
+2,1,2,Departure and airport transfer from Lahore.
+3,1,3,Leisure day for personal exploration in Lahore.
+4,1,4,Photography session at scenic viewpoints in Lahore.
+5,2,1,Day trip to nearby attractions around Karachi.
+6,2,2,Adventure activity such as hiking or trekking in Karachi.
+7,3,1,Cultural performance and folk music night in Multan.
+8,3,2,Departure and airport transfer from Multan.
+9,3,3,Arrival and check-in at hotel in Multan.
+10,3,4,Adventure activity such as hiking or trekking in Multan.
+11,4,1,Visit to local bazaars and shopping areas in Islamabad.
+12,4,2,Cultural performance and folk music night in Islamabad.
+13,4,3,Adventure activity such as hiking or trekking in Islamabad.
+14,5,1,Arrival and check-in at hotel in Quetta.
+15,5,2,Photography session at scenic viewpoints in Quetta.
+16,5,3,Dinner at a traditional restaurant in Quetta.
+17,6,1,Photography session at scenic viewpoints in Multan.
+18,6,2,Arrival and check-in at hotel in Multan.
+19,6,3,Day trip to nearby attractions around Multan.
+20,6,4,Dinner at a traditional restaurant in Multan.
+21,7,1,Guided city tour including historical landmarks of Multan.
+22,7,2,Visit to local bazaars and shopping areas in Multan.
+23,7,3,Dinner at a traditional restaurant in Multan.
+24,8,1,Leisure day for personal exploration in Karachi.
+25,8,2,Photography session at scenic viewpoints in Karachi.
+26,8,3,Visit to local bazaars and shopping areas in Karachi.
+27,9,1,Departure and airport transfer from Peshawar.
+28,9,2,Guided city tour including historical landmarks of Peshawar.
+29,10,1,Adventure activity such as hiking or trekking in Faisalabad.
+30,10,2,Arrival and check-in at hotel in Faisalabad.
+31,10,3,Dinner at a traditional restaurant in Faisalabad.
+32,10,4,Day trip to nearby attractions around Faisalabad.
+33,11,1,Day trip to nearby attractions around Lahore.
+34,11,2,Adventure activity such as hiking or trekking in Lahore.
+35,11,3,Cultural performance and folk music night in Lahore.
+36,12,1,Photography session at scenic viewpoints in Faisalabad.
+37,12,2,Dinner at a traditional restaurant in Faisalabad.
+38,13,1,Adventure activity such as hiking or trekking in Islamabad.
+39,13,2,Arrival and check-in at hotel in Islamabad.
+40,14,1,Cultural performance and folk music night in Rawalpindi.
+41,14,2,Photography session at scenic viewpoints in Rawalpindi.
+42,15,1,Photography session at scenic viewpoints in Karachi.
+43,15,2,Visit to local bazaars and shopping areas in Karachi.
+44,15,3,Day trip to nearby attractions around Karachi.
+45,16,1,Photography session at scenic viewpoints in Multan.
+46,16,2,Dinner at a traditional restaurant in Multan.
+47,16,3,Adventure activity such as hiking or trekking in Multan.
+48,17,1,Photography session at scenic viewpoints in Islamabad.
+49,17,2,Visit to local bazaars and shopping areas in Islamabad.
+50,18,1,Arrival and check-in at hotel in Rawalpindi.
+51,18,2,Cultural performance and folk music night in Rawalpindi.
+52,18,3,Leisure day for personal exploration in Rawalpindi.
+53,18,4,Adventure activity such as hiking or trekking in Rawalpindi.
+54,19,1,Dinner at a traditional restaurant in Lahore.
+55,19,2,Arrival and check-in at hotel in Lahore.
+56,20,1,Cultural performance and folk music night in Lahore.
+57,20,2,Arrival and check-in at hotel in Lahore.
+58,20,3,Guided city tour including historical landmarks of Lahore.
+59,21,1,Departure and airport transfer from Faisalabad.
+60,21,2,Dinner at a traditional restaurant in Faisalabad.
+61,22,1,Day trip to nearby attractions around Rawalpindi.
+62,22,2,Departure and airport transfer from Rawalpindi.
+63,22,3,Dinner at a traditional restaurant in Rawalpindi.
+64,23,1,Adventure activity such as hiking or trekking in Faisalabad.
+65,23,2,Cultural performance and folk music night in Faisalabad.
+66,23,3,Guided city tour including historical landmarks of Faisalabad.
+67,23,4,Visit to local bazaars and shopping areas in Faisalabad.
+68,24,1,Dinner at a traditional restaurant in Islamabad.
+69,24,2,Guided city tour including historical landmarks of Islamabad.
+70,25,1,Photography session at scenic viewpoints in Karachi.
+71,25,2,Departure and airport transfer from Karachi.
+72,25,3,Guided city tour including historical landmarks of Karachi.
+73,25,4,Cultural performance and folk music night in Karachi.
+74,26,1,Adventure activity such as hiking or trekking in Multan.
+75,26,2,Dinner at a traditional restaurant in Multan.
+76,26,3,Visit to local bazaars and shopping areas in Multan.
+77,26,4,Departure and airport transfer from Multan.
+78,27,1,Day trip to nearby attractions around Faisalabad.
+79,27,2,Visit to local bazaars and shopping areas in Faisalabad.
+80,27,3,Guided city tour including historical landmarks of Faisalabad.
+81,27,4,Photography session at scenic viewpoints in Faisalabad.
+82,28,1,Cultural performance and folk music night in Multan.
+83,28,2,Arrival and check-in at hotel in Multan.
+84,28,3,Visit to local bazaars and shopping areas in Multan.
+85,28,4,Photography session at scenic viewpoints in Multan.
+86,29,1,Arrival and check-in at hotel in Quetta.
+87,29,2,Guided city tour including historical landmarks of Quetta.
+88,29,3,Leisure day for personal exploration in Quetta.
+89,29,4,Departure and airport transfer from Quetta.
+90,30,1,Leisure day for personal exploration in Lahore.
+91,30,2,Visit to local bazaars and shopping areas in Lahore.
+92,30,3,Cultural performance and folk music night in Lahore.
+93,31,1,Adventure activity such as hiking or trekking in Multan.
+94,31,2,Day trip to nearby attractions around Multan.
+95,31,3,Guided city tour including historical landmarks of Multan.
+96,32,1,Visit to local bazaars and shopping areas in Quetta.
+97,32,2,Guided city tour including historical landmarks of Quetta.
+98,32,3,Cultural performance and folk music night in Quetta.
+99,32,4,Arrival and check-in at hotel in Quetta.
+100,33,1,Cultural performance and folk music night in Quetta.
+101,33,2,Departure and airport transfer from Quetta.
+102,33,3,Day trip to nearby attractions around Quetta.
+103,34,1,Departure and airport transfer from Rawalpindi.
+104,34,2,Dinner at a traditional restaurant in Rawalpindi.
+105,35,1,Visit to local bazaars and shopping areas in Multan.
+106,35,2,Adventure activity such as hiking or trekking in Multan.
+107,35,3,Photography session at scenic viewpoints in Multan.
+108,36,1,Arrival and check-in at hotel in Quetta.
+109,36,2,Guided city tour including historical landmarks of Quetta.
+110,36,3,Cultural performance and folk music night in Quetta.
+111,37,1,Cultural performance and folk music night in Lahore.
+112,37,2,Departure and airport transfer from Lahore.
+113,37,3,Visit to local bazaars and shopping areas in Lahore.
+114,38,1,Departure and airport transfer from Faisalabad.
+115,38,2,Visit to local bazaars and shopping areas in Faisalabad.
+116,38,3,Guided city tour including historical landmarks of Faisalabad.
+117,39,1,Guided city tour including historical landmarks of Peshawar.
+118,39,2,Adventure activity such as hiking or trekking in Peshawar.
+119,39,3,Departure and airport transfer from Peshawar.
+120,39,4,Leisure day for personal exploration in Peshawar.
+121,40,1,Cultural performance and folk music night in Faisalabad.
+122,40,2,Leisure day for personal exploration in Faisalabad.
+123,40,3,Photography session at scenic viewpoints in Faisalabad.
+124,40,4,Guided city tour including historical landmarks of Faisalabad.
+125,41,1,Visit to local bazaars and shopping areas in Rawalpindi.
+126,41,2,Cultural performance and folk music night in Rawalpindi.
+127,41,3,Leisure day for personal exploration in Rawalpindi.
+128,41,4,Arrival and check-in at hotel in Rawalpindi.
+129,42,1,Departure and airport transfer from Multan.
+130,42,2,Leisure day for personal exploration in Multan.
+131,43,1,Adventure activity such as hiking or trekking in Peshawar.
+132,43,2,Photography session at scenic viewpoints in Peshawar.
+133,43,3,Day trip to nearby attractions around Peshawar.
+134,43,4,Guided city tour including historical landmarks of Peshawar.
+135,44,1,Departure and airport transfer from Lahore.
+136,44,2,Cultural performance and folk music night in Lahore.
+137,44,3,Guided city tour including historical landmarks of Lahore.
+138,44,4,Dinner at a traditional restaurant in Lahore.
+139,45,1,Photography session at scenic viewpoints in Quetta.
+140,45,2,Guided city tour including historical landmarks of Quetta.
+141,45,3,Cultural performance and folk music night in Quetta.
+142,46,1,Leisure day for personal exploration in Islamabad.
+143,46,2,Guided city tour including historical landmarks of Islamabad.
+144,46,3,Photography session at scenic viewpoints in Islamabad.
+145,47,1,Cultural performance and folk music night in Peshawar.
+146,47,2,Arrival and check-in at hotel in Peshawar.
+147,47,3,Guided city tour including historical landmarks of Peshawar.
+148,48,1,Departure and airport transfer from Rawalpindi.
+149,48,2,Arrival and check-in at hotel in Rawalpindi.
+150,49,1,Visit to local bazaars and shopping areas in Islamabad.
+151,49,2,Cultural performance and folk music night in Islamabad.
+152,49,3,Dinner at a traditional restaurant in Islamabad.
+153,49,4,Day trip to nearby attractions around Islamabad.
+154,50,1,Day trip to nearby attractions around Quetta.
+155,50,2,Adventure activity such as hiking or trekking in Quetta.
+156,51,1,Dinner at a traditional restaurant in Faisalabad.
+157,51,2,Leisure day for personal exploration in Faisalabad.
+158,51,3,Adventure activity such as hiking or trekking in Faisalabad.
+159,51,4,Arrival and check-in at hotel in Faisalabad.
+160,52,1,Photography session at scenic viewpoints in Karachi.
+161,52,2,Leisure day for personal exploration in Karachi.
+162,52,3,Visit to local bazaars and shopping areas in Karachi.
+163,52,4,Departure and airport transfer from Karachi.
+164,53,1,Adventure activity such as hiking or trekking in Faisalabad.
+165,53,2,Photography session at scenic viewpoints in Faisalabad.
+166,54,1,Photography session at scenic viewpoints in Karachi.
+167,54,2,Adventure activity such as hiking or trekking in Karachi.
+168,55,1,Arrival and check-in at hotel in Lahore.
+169,55,2,Day trip to nearby attractions around Lahore.
+170,55,3,Leisure day for personal exploration in Lahore.
+171,56,1,Adventure activity such as hiking or trekking in Peshawar.
+172,56,2,Leisure day for personal exploration in Peshawar.
+173,56,3,Photography session at scenic viewpoints in Peshawar.
+174,56,4,Day trip to nearby attractions around Peshawar.
+175,57,1,Day trip to nearby attractions around Peshawar.
+176,57,2,Visit to local bazaars and shopping areas in Peshawar.
+177,57,3,Cultural performance and folk music night in Peshawar.
+178,57,4,Guided city tour including historical landmarks of Peshawar.
+179,58,1,Leisure day for personal exploration in Rawalpindi.
+180,58,2,Adventure activity such as hiking or trekking in Rawalpindi.
+181,58,3,Departure and airport transfer from Rawalpindi.
+182,58,4,Guided city tour including historical landmarks of Rawalpindi.
+183,59,1,Visit to local bazaars and shopping areas in Faisalabad.
+184,59,2,Departure and airport transfer from Faisalabad.
+185,59,3,Arrival and check-in at hotel in Faisalabad.
+186,59,4,Cultural performance and folk music night in Faisalabad.
+187,60,1,Cultural performance and folk music night in Karachi.
+188,60,2,Leisure day for personal exploration in Karachi.

@@ -1,0 +1,61 @@
+DestinationID,DestCity,DestCountry,DestRegion,DestRating
+1,Islamabad,Pakistan,Gilgit-Baltistan,4
+2,Skardu,Pakistan,Gilgit-Baltistan,3
+3,Murree,Pakistan,Gilgit-Baltistan,3
+4,Peshawar,Pakistan,Sindh,5
+5,Islamabad,Pakistan,Azad Kashmir,2
+6,Karachi,Pakistan,Balochistan,3
+7,Skardu,Pakistan,Azad Kashmir,4
+8,Swat,Pakistan,Sindh,2
+9,Islamabad,Pakistan,Gilgit-Baltistan,1
+10,Islamabad,Pakistan,Gilgit-Baltistan,4
+11,Islamabad,Pakistan,Balochistan,5
+12,Multan,Pakistan,Balochistan,3
+13,Peshawar,Pakistan,Khyber Pakhtunkhwa,3
+14,Multan,Pakistan,Azad Kashmir,1
+15,Swat,Pakistan,Punjab,2
+16,Lahore,Pakistan,Sindh,3
+17,Peshawar,Pakistan,Balochistan,1
+18,Peshawar,Pakistan,Balochistan,3
+19,Hunza,Pakistan,Khyber Pakhtunkhwa,3
+20,Multan,Pakistan,Azad Kashmir,3
+21,Murree,Pakistan,Punjab,4
+22,Karachi,Pakistan,Khyber Pakhtunkhwa,5
+23,Skardu,Pakistan,Azad Kashmir,5
+24,Multan,Pakistan,Sindh,3
+25,Murree,Pakistan,Khyber Pakhtunkhwa,5
+26,Peshawar,Pakistan,Balochistan,4
+27,Karachi,Pakistan,Gilgit-Baltistan,5
+28,Hunza,Pakistan,Gilgit-Baltistan,2
+29,Islamabad,Pakistan,Balochistan,3
+30,Swat,Pakistan,Balochistan,5
+31,Bahawalpur,Pakistan,Gilgit-Baltistan,1
+32,Karachi,Pakistan,Sindh,3
+33,Skardu,Pakistan,Khyber Pakhtunkhwa,3
+34,Hunza,Pakistan,Balochistan,3
+35,Bahawalpur,Pakistan,Balochistan,4
+36,Hunza,Pakistan,Gilgit-Baltistan,3
+37,Bahawalpur,Pakistan,Azad Kashmir,4
+38,Swat,Pakistan,Sindh,2
+39,Lahore,Pakistan,Sindh,2
+40,Hunza,Pakistan,Balochistan,1
+41,Skardu,Pakistan,Sindh,4
+42,Karachi,Pakistan,Punjab,1
+43,Peshawar,Pakistan,Azad Kashmir,1
+44,Lahore,Pakistan,Gilgit-Baltistan,5
+45,Karachi,Pakistan,Punjab,3
+46,Bahawalpur,Pakistan,Sindh,1
+47,Swat,Pakistan,Khyber Pakhtunkhwa,2
+48,Skardu,Pakistan,Balochistan,3
+49,Peshawar,Pakistan,Balochistan,2
+50,Islamabad,Pakistan,Azad Kashmir,2
+51,Lahore,Pakistan,Punjab,3
+52,Murree,Pakistan,Gilgit-Baltistan,4
+53,Multan,Pakistan,Khyber Pakhtunkhwa,5
+54,Peshawar,Pakistan,Sindh,5
+55,Islamabad,Pakistan,Azad Kashmir,5
+56,Peshawar,Pakistan,Balochistan,5
+57,Swat,Pakistan,Azad Kashmir,5
+58,Hunza,Pakistan,Khyber Pakhtunkhwa,4
+59,Multan,Pakistan,Sindh,1
+60,Peshawar,Pakistan,Khyber Pakhtunkhwa,3

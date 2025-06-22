@@ -1,0 +1,121 @@
+PaymentID,PaymentMethod,TransactionDate,PaymentAmount,FraudFlag,PaymentStatus
+1,Credit Card,2024-05-19,84273.37,0,Pending
+2,Credit Card,2025-01-23,14616.39,0,Refunded
+3,Bank Transfer,2024-09-10,23346.35,0,Pending
+4,Mobile Wallet,2024-11-03,75880.3,1,Refunded
+5,Mobile Wallet,2025-01-03,88868.28,0,Pending
+6,Mobile Wallet,2024-12-08,52945.81,0,Refunded
+7,Cash,2025-03-19,90736.07,1,Failed
+8,Mobile Wallet,2024-12-13,77597.51,1,Failed
+9,Bank Transfer,2025-01-06,58498.75,0,Refunded
+10,Cash,2024-07-12,39200.81,1,Refunded
+11,Mobile Wallet,2024-09-24,5018.58,0,Failed
+12,Credit Card,2024-07-17,54172.89,1,Completed
+13,Cash,2024-11-23,98517.47,0,Failed
+14,Credit Card,2024-06-13,78294.69,1,Pending
+15,Credit Card,2024-09-27,8584.95,1,Pending
+16,Bank Transfer,2024-08-14,30173.88,0,Pending
+17,Cash,2025-04-03,82052.05,0,Refunded
+18,Bank Transfer,2024-12-06,74755.27,1,Refunded
+19,Bank Transfer,2024-08-20,51386.26,0,Failed
+20,Credit Card,2024-10-06,74424.99,1,Completed
+21,Credit Card,2024-11-11,92577.79,1,Failed
+22,Mobile Wallet,2024-06-05,44569.56,0,Pending
+23,Credit Card,2024-07-04,65219.27,1,Completed
+24,Cash,2024-12-24,54816.42,1,Pending
+25,Cash,2024-06-07,52728.15,0,Pending
+26,Credit Card,2024-11-26,68995.35,1,Refunded
+27,Credit Card,2024-11-11,26098.13,1,Refunded
+28,Bank Transfer,2025-01-05,17557.96,0,Refunded
+29,Credit Card,2025-02-19,57074.48,1,Completed
+30,Mobile Wallet,2024-07-02,52673.2,0,Pending
+31,Mobile Wallet,2025-03-15,58133.14,1,Refunded
+32,Bank Transfer,2024-06-07,58310.92,0,Pending
+33,Credit Card,2024-08-13,30294.42,1,Failed
+34,Credit Card,2025-01-07,15690.34,1,Refunded
+35,Cash,2025-01-13,38089.25,1,Failed
+36,Credit Card,2025-03-29,78119.72,0,Failed
+37,Mobile Wallet,2024-11-04,64202.3,1,Completed
+38,Bank Transfer,2025-04-03,23970.1,1,Pending
+39,Credit Card,2024-06-06,15675.32,0,Pending
+40,Bank Transfer,2024-09-29,87531.47,1,Completed
+41,Cash,2025-04-03,70910.55,0,Failed
+42,Mobile Wallet,2025-02-08,49763.08,1,Pending
+43,Bank Transfer,2024-06-10,24361.13,1,Refunded
+44,Bank Transfer,2024-12-25,71031.76,0,Refunded
+45,Credit Card,2025-04-12,29268.35,0,Failed
+46,Bank Transfer,2024-11-20,79972.91,1,Completed
+47,Mobile Wallet,2025-04-06,67202.0,0,Completed
+48,Mobile Wallet,2024-06-15,67735.42,1,Completed
+49,Credit Card,2024-08-16,32787.08,1,Pending
+50,Mobile Wallet,2024-05-11,53311.33,0,Failed
+51,Mobile Wallet,2024-11-17,87343.41,0,Pending
+52,Bank Transfer,2024-11-07,52561.83,1,Completed
+53,Credit Card,2025-01-19,28502.25,1,Failed
+54,Mobile Wallet,2024-05-30,42372.98,0,Completed
+55,Cash,2024-06-25,70009.58,1,Failed
+56,Bank Transfer,2024-08-16,99619.47,1,Completed
+57,Cash,2025-03-07,88474.34,0,Failed
+58,Bank Transfer,2025-03-22,19412.28,1,Pending
+59,Credit Card,2024-06-10,74339.52,0,Refunded
+60,Bank Transfer,2025-01-22,59425.36,1,Failed
+61,Cash,2024-04-26,47671.07,0,Pending
+62,Bank Transfer,2025-02-06,60197.92,0,Pending
+63,Cash,2024-08-16,70410.55,0,Refunded
+64,Bank Transfer,2025-03-22,67342.02,0,Failed
+65,Credit Card,2024-09-22,57947.33,0,Pending
+66,Cash,2024-09-21,84754.64,0,Completed
+67,Cash,2024-08-10,88612.53,1,Refunded
+68,Cash,2024-10-04,47085.43,1,Pending
+69,Bank Transfer,2025-01-29,15143.29,0,Completed
+70,Cash,2025-04-12,62532.43,0,Pending
+71,Bank Transfer,2025-02-28,70300.9,1,Completed
+72,Mobile Wallet,2025-03-28,17738.23,1,Failed
+73,Bank Transfer,2024-12-18,85952.3,1,Refunded
+74,Bank Transfer,2025-04-12,20559.71,0,Completed
+75,Mobile Wallet,2025-01-26,77631.19,0,Failed
+76,Mobile Wallet,2024-07-30,26142.65,0,Pending
+77,Credit Card,2024-06-13,21822.43,1,Refunded
+78,Cash,2025-02-11,87343.62,0,Refunded
+79,Mobile Wallet,2024-06-26,78740.4,1,Failed
+80,Mobile Wallet,2024-05-26,63092.96,0,Completed
+81,Mobile Wallet,2024-06-05,48405.54,0,Pending
+82,Mobile Wallet,2024-06-25,98463.91,0,Refunded
+83,Credit Card,2024-04-25,23035.78,1,Refunded
+84,Cash,2025-02-05,78499.32,1,Refunded
+85,Bank Transfer,2024-12-08,45133.91,0,Pending
+86,Mobile Wallet,2024-12-10,83839.88,1,Completed
+87,Credit Card,2024-07-27,22078.28,0,Refunded
+88,Mobile Wallet,2024-12-06,35728.79,0,Pending
+89,Mobile Wallet,2024-11-21,61079.97,0,Refunded
+90,Credit Card,2024-12-08,28757.82,0,Completed
+91,Credit Card,2024-07-13,15845.67,1,Failed
+92,Credit Card,2024-12-02,54762.64,1,Pending
+93,Mobile Wallet,2024-07-14,57282.86,0,Pending
+94,Cash,2024-07-13,58721.7,0,Pending
+95,Bank Transfer,2025-01-06,21992.34,0,Refunded
+96,Cash,2024-04-25,34404.24,1,Failed
+97,Bank Transfer,2024-09-01,16167.63,0,Pending
+98,Credit Card,2024-05-15,64143.23,1,Completed
+99,Mobile Wallet,2025-01-07,52274.62,1,Completed
+100,Mobile Wallet,2025-02-11,27598.44,1,Refunded
+101,Mobile Wallet,2024-10-17,46978.16,0,Pending
+102,Cash,2024-06-06,63877.77,0,Completed
+103,Bank Transfer,2024-10-27,19084.34,1,Completed
+104,Bank Transfer,2025-03-09,86113.78,1,Failed
+105,Credit Card,2024-12-05,9657.98,1,Pending
+106,Bank Transfer,2024-10-14,68848.6,0,Refunded
+107,Cash,2025-01-16,93490.58,0,Failed
+108,Cash,2024-12-23,40014.1,1,Completed
+109,Mobile Wallet,2024-09-07,85114.41,0,Failed
+110,Mobile Wallet,2024-06-25,17781.85,1,Failed
+111,Mobile Wallet,2025-03-11,54841.39,0,Completed
+112,Credit Card,2024-09-12,59279.87,0,Refunded
+113,Cash,2024-10-22,45570.09,1,Failed
+114,Cash,2024-10-16,93075.01,1,Refunded
+115,Mobile Wallet,2024-06-07,81758.13,0,Failed
+116,Bank Transfer,2024-06-17,5150.19,0,Refunded
+117,Credit Card,2024-06-29,75059.5,0,Refunded
+118,Mobile Wallet,2024-07-11,9321.76,1,Pending
+119,Credit Card,2024-04-27,65858.74,1,Failed
+120,Credit Card,2024-09-20,34238.39,1,Completed

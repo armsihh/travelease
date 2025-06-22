@@ -1,0 +1,61 @@
+AbandonedBookingID,ReasonOfAbandonment,AbandonDate,PotentialRevenue,LaterCompleted,Comments
+1,Session timeout,2024-07-01,11411.16,0,User took too long; session expired.
+2,Changed travel plans,2024-06-05,40746.43,1,User had to cancel due to emergency.
+3,Bank limit issue,2025-02-14,18124.69,1,User's card limit was exceeded.
+4,Session timeout,2024-11-10,18036.95,0,User took too long; session expired.
+5,Changed travel plans,2025-03-21,20521.98,0,User had to cancel due to emergency.
+6,Website error,2024-09-04,13489.7,0,Page crashed at final confirmation.
+7,Verification delay,2024-11-07,6239.54,1,OTP was not received on time.
+8,Found cheaper alternative,2024-10-26,16268.42,1,User found a better deal elsewhere.
+9,Payment failure,2025-04-04,7060.12,1,Transaction declined during checkout.
+10,Session timeout,2024-07-29,20339.21,1,User took too long; session expired.
+11,Website error,2025-03-03,39871.84,0,Page crashed at final confirmation.
+12,Verification delay,2024-06-17,20308.86,1,OTP was not received on time.
+13,Changed travel plans,2024-07-23,39466.64,0,User had to cancel due to emergency.
+14,Payment failure,2025-04-04,3299.76,1,Transaction declined during checkout.
+15,Bank limit issue,2025-03-01,13950.89,1,User's card limit was exceeded.
+16,Found cheaper alternative,2024-10-19,42459.98,0,User found a better deal elsewhere.
+17,Verification delay,2025-02-22,3068.72,1,OTP was not received on time.
+18,Payment failure,2024-08-07,37689.89,1,Transaction declined during checkout.
+19,Website error,2025-01-29,12644.14,0,Page crashed at final confirmation.
+20,Changed travel plans,2025-03-19,26125.36,0,User had to cancel due to emergency.
+21,Payment failure,2024-08-24,36447.67,0,Transaction declined during checkout.
+22,Bank limit issue,2025-02-21,46299.9,1,User's card limit was exceeded.
+23,Bank limit issue,2024-05-29,45092.16,1,User's card limit was exceeded.
+24,Session timeout,2024-10-13,6990.41,0,User took too long; session expired.
+25,Payment failure,2024-05-14,9275.15,1,Transaction declined during checkout.
+26,Website error,2024-06-08,30819.1,0,Page crashed at final confirmation.
+27,Changed travel plans,2025-02-01,34134.86,0,User had to cancel due to emergency.
+28,Verification delay,2024-07-11,16708.77,1,OTP was not received on time.
+29,Found cheaper alternative,2025-03-15,21468.78,1,User found a better deal elsewhere.
+30,Payment failure,2025-01-02,24279.62,0,Transaction declined during checkout.
+31,Verification delay,2025-01-21,47347.07,0,OTP was not received on time.
+32,Changed travel plans,2025-01-01,39196.89,0,User had to cancel due to emergency.
+33,Website error,2024-09-16,7965.91,1,Page crashed at final confirmation.
+34,Session timeout,2025-03-09,17759.56,0,User took too long; session expired.
+35,Website error,2025-02-21,19839.51,0,Page crashed at final confirmation.
+36,Verification delay,2024-11-17,17490.46,1,OTP was not received on time.
+37,Verification delay,2024-09-04,8635.94,0,OTP was not received on time.
+38,Changed travel plans,2024-05-20,35244.58,0,User had to cancel due to emergency.
+39,Changed travel plans,2025-02-16,42288.46,1,User had to cancel due to emergency.
+40,Found cheaper alternative,2024-09-15,7287.01,0,User found a better deal elsewhere.
+41,Bank limit issue,2024-04-20,21623.49,0,User's card limit was exceeded.
+42,Payment failure,2024-07-26,17045.51,0,Transaction declined during checkout.
+43,Session timeout,2024-11-09,47748.54,1,User took too long; session expired.
+44,Payment failure,2024-06-01,38159.69,0,Transaction declined during checkout.
+45,Payment failure,2024-10-08,24716.03,0,Transaction declined during checkout.
+46,Changed travel plans,2024-09-05,3561.98,0,User had to cancel due to emergency.
+47,Found cheaper alternative,2025-01-01,12312.25,1,User found a better deal elsewhere.
+48,Session timeout,2025-01-30,35255.41,0,User took too long; session expired.
+49,Payment failure,2025-01-01,30547.58,0,Transaction declined during checkout.
+50,Bank limit issue,2024-07-25,49866.59,0,User's card limit was exceeded.
+51,Payment failure,2024-11-28,23841.27,0,Transaction declined during checkout.
+52,Payment failure,2024-09-09,45538.66,1,Transaction declined during checkout.
+53,Payment failure,2025-02-28,5006.73,1,Transaction declined during checkout.
+54,Verification delay,2024-12-18,10895.49,1,OTP was not received on time.
+55,Payment failure,2024-09-06,37048.25,1,Transaction declined during checkout.
+56,Changed travel plans,2024-05-27,20988.28,1,User had to cancel due to emergency.
+57,Found cheaper alternative,2025-01-02,19635.33,0,User found a better deal elsewhere.
+58,Payment failure,2024-07-14,16153.16,0,Transaction declined during checkout.
+59,Bank limit issue,2024-10-15,31863.01,0,User's card limit was exceeded.
+60,Session timeout,2024-04-24,16869.94,1,User took too long; session expired.

@@ -1,0 +1,61 @@
+InquiryID,TravelerID,TourOperatorID,InqCreationTime,InqComment,InqResponseTime
+1,T0027,O0077,4/4/2025 3:30,Can I get a tour guide who speaks Urdu?,4/6/2025 3:30
+2,T0001,O0061,6/28/2024 1:52,Is travel insurance included?,6/30/2024 1:52
+3,T0019,O0091,8/1/2024 4:31,Are there any adventure activities included?,8/1/2024 4:31
+4,T0049,O0091,8/3/2024 1:56,Can I customize the itinerary?,8/7/2024 1:56
+5,T0050,O0088,10/6/2024 14:37,Can I make a partial payment now and pay the rest later?,10/10/2024 14:37
+6,T0015,O0111,3/25/2025 11:36,Do you provide pickup from the airport?,3/25/2025 11:36
+7,T0024,O0073,6/13/2024 2:50,Do you provide pickup from the airport?,6/19/2024 2:50
+8,T0028,O0086,4/29/2024 20:27,Can I reschedule the trip after booking?,5/2/2024 20:27
+9,T0046,O0108,12/10/2024 21:23,How many days is the trip?,12/16/2024 21:23
+10,T0015,O0077,12/12/2024 20:38,Do I need a visa for this destination?,12/13/2024 20:38
+11,T0041,O0076,12/12/2024 0:08,Can I get a tour guide who speaks Urdu?,12/16/2024 0:08
+12,T0042,O0108,7/20/2024 20:22,Do I need a visa for this destination?,7/24/2024 20:22
+13,T0013,O0115,12/23/2024 18:34,Can I reschedule the trip after booking?,12/24/2024 18:34
+14,T0009,O0079,8/9/2024 0:04,Is this a guided tour or self-guided?,8/10/2024 0:04
+15,T0040,O0089,10/27/2024 3:30,Can I make a partial payment now and pay the rest later?,10/31/2024 3:30
+16,T0032,O0073,9/23/2024 9:32,Can I customize the itinerary?,9/28/2024 9:32
+17,T0010,O0064,3/25/2025 5:35,Can I reschedule the trip after booking?,3/25/2025 5:35
+18,T0007,O0079,11/16/2024 6:17,Is this destination family-friendly?,11/20/2024 6:17
+19,T0046,O0089,10/19/2024 10:23,What kind of transport will be provided?,10/19/2024 10:23
+20,T0006,O0070,5/10/2024 1:52,Are there any adventure activities included?,5/10/2024 1:52
+21,T0014,O0082,5/20/2024 11:07,Can I get a tour guide who speaks Urdu?,5/26/2024 11:07
+22,T0051,O0112,8/3/2024 1:12,Is travel insurance included?,8/10/2024 1:12
+23,T0030,O0105,9/12/2024 3:27,What are the COVID-19 safety protocols?,9/12/2024 3:27
+24,T0006,O0114,6/8/2024 16:38,What is the refund policy?,6/10/2024 16:38
+25,T0018,O0110,9/26/2024 5:03,Is hotel accommodation included in this trip?,10/2/2024 5:03
+26,T0035,O0091,7/2/2024 20:35,Are meals included in the package?,7/4/2024 20:35
+27,T0058,O0114,12/21/2024 23:27,How many days is the trip?,12/25/2024 23:27
+28,T0054,O0061,3/25/2025 23:03,What kind of transport will be provided?,3/26/2025 23:03
+29,T0025,O0110,2/19/2025 23:55,What kind of transport will be provided?,2/26/2025 23:55
+30,T0048,O0063,11/6/2024 14:26,Is this a guided tour or self-guided?,11/9/2024 14:26
+31,T0048,O0110,7/22/2024 3:43,Can I bring pets along?,7/23/2024 3:43
+32,T0043,O0074,12/17/2024 8:33,How many days is the trip?,12/24/2024 8:33
+33,T0044,O0080,2/21/2025 22:15,Can I reschedule the trip after booking?,2/26/2025 22:15
+34,T0041,O0107,11/13/2024 12:44,Do you provide pickup from the airport?,11/13/2024 12:44
+35,T0034,O0068,2/19/2025 2:00,Are there any adventure activities included?,2/23/2025 2:00
+36,T0041,O0080,4/23/2024 23:32,Is travel insurance included?,4/26/2024 23:32
+37,T0057,O0064,9/11/2024 22:38,Do you offer group discounts?,9/14/2024 22:38
+38,T0016,O0101,2/14/2025 1:29,What are the COVID-19 safety protocols?,2/20/2025 1:29
+39,T0001,O0071,1/18/2025 10:35,Is there any age restriction for this trip?,1/22/2025 10:35
+40,T0008,O0086,9/2/2024 20:40,Can I customize the itinerary?,9/5/2024 20:40
+41,T0003,O0098,10/19/2024 16:29,Can I make a partial payment now and pay the rest later?,10/26/2024 16:29
+42,T0010,O0084,11/13/2024 20:46,What kind of transport will be provided?,11/14/2024 20:46
+43,T0011,O0092,2/13/2025 21:00,Can I make a partial payment now and pay the rest later?,2/14/2025 21:00
+44,T0022,O0120,10/21/2024 15:02,What is the refund policy?,10/21/2024 15:02
+45,T0023,O0102,8/28/2024 0:07,Do you provide pickup from the airport?,8/30/2024 0:07
+46,T0051,O0067,4/5/2025 20:16,Are there any adventure activities included?,4/7/2025 20:16
+47,T0015,O0081,11/22/2024 1:45,Is this a guided tour or self-guided?,11/27/2024 1:45
+48,T0047,O0073,10/28/2024 12:08,How many days is the trip?,10/28/2024 12:08
+49,T0023,O0107,8/19/2024 7:04,Are there any hidden charges?,8/21/2024 7:04
+50,T0058,O0063,9/14/2024 5:28,Is this a guided tour or self-guided?,9/21/2024 5:28
+51,T0036,O0079,7/30/2024 10:08,Are meals included in the package?,8/6/2024 10:08
+52,T0037,O0072,6/25/2024 5:30,What are the COVID-19 safety protocols?,6/30/2024 5:30
+53,T0047,O0090,4/26/2024 12:25,Can I make a partial payment now and pay the rest later?,4/30/2024 12:25
+54,T0059,O0116,8/18/2024 5:39,Is hotel accommodation included in this trip?,8/20/2024 5:39
+55,T0034,O0070,12/4/2024 7:01,Can I get a tour guide who speaks Urdu?,12/11/2024 7:01
+56,T0053,O0077,7/10/2024 10:55,Is this a guided tour or self-guided?,7/15/2024 10:55
+57,T0001,O0110,4/27/2024 18:37,Can I reschedule the trip after booking?,5/3/2024 18:37
+58,T0057,O0062,3/30/2025 6:38,Can I make a partial payment now and pay the rest later?,4/4/2025 6:38
+59,T0016,O0081,2/25/2025 5:40,Do you provide pickup from the airport?,2/26/2025 5:40
+60,T0053,O0085,2/12/2025 18:00,Can I bring pets along?,2/15/2025 18:00
